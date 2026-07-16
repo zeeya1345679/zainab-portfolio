@@ -1,0 +1,347 @@
+  * {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+ background: linear-gradient(135deg, #f8f5ff, #e8f7f1);
+}
+
+h1, h2 {
+    color: #333;
+}
+
+h1 {
+    color: purple;
+    text-align: center;
+    font-size: 40px;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #333;
+}
+
+nav h2 {
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+nav a:hover {
+    color: #ddd;
+}
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #f8f4ff, #eef7ff);
+    border-radius: 0 0 40px 40px;
+}
+.hero p {
+    font-size: 18px;
+    max-width: 600px;
+    margin: 20px auto;
+}
+.hero h1 {
+    font-size: 55px;
+    color: #2c2c2c;
+    margin-bottom: 10px;
+}
+.hero h2 {
+    font-size: 24px;
+    color: #6b7280;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+                                                                                                                                                                                           
+.hero p {
+    font-size: 18px;
+    max-width: 600px;
+    margin: 20px auto;
+}
+.hero img {
+    width: 190px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid white;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+    margin-bottom: 25px;
+}
+.hero button {
+    background-color: #333;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 25px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+.hero button:hover {
+    background-color: #555;
+    transform: scale(1.05);
+}
+.hero-button {
+    display: inline-block;
+    background-color: #333;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 16px;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background-color: #555;
+    transform: scale(1.05);
+}
+.about {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 35px;
+}
+
+.about p {
+    max-width: 700px;
+    margin: 20px auto;
+    font-size: 18px;
+    line-height: 1.6;
+}.skills {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.skill-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.skill-card {
+    width: 250px;
+    padding: 25px;
+    background-color: #F3EDFF;
+    border: 1px solid #e5e7eb;
+    border-left: 5px solid purple;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+}
+
+.experience {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.experience-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.experience-card {
+    width: 45%;
+    padding: 25px;
+    background-color: #EEF9F1;
+    border: 1px solid #e5e7eb;
+    border-left: 5px solid #2c5f2d;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.experience-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+}
+
+
+.experience-card h3 {
+    color: #2c5f2d;
+    font-size: 22px;
+}
+
+.experience-card p {
+    line-height: 1.6;
+    color: #555;
+}
+
+.project-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    width: 300px;
+    padding: 20px;
+    background-color: #EEF5FF;
+    border: 1px solid #e5e7eb;
+    border-left: 5px solid #4A6FA5;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+}
+
+
+.project-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.project-card h3 {
+    margin-top: 15px;
+    font-size: 22px;
+    color: #2c5f2d;
+}
+
+.project-card p {
+    line-height: 1.6;
+    color: #555;
+}
+.project-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #2c5f2d;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.project-button:hover {
+    background-color: #1f4320;
+}
+.project-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.projects {
+    padding: 50px 20px;
+}
+
+.projects h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.project-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.contact {
+    padding: 60px 20px;
+    text-align: center;
+} 
+.skill-card:hover,
+.project-card:hover {
+    transform: translateY(-5px);
+}
+.projects {
+    padding: 60px 20px;
+    text-align: center;
+}
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    margin-top: 50px;
+}
+
+footer h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin: 8px 0;
+    color: #ddd;
+}
+@media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    .experience-card {
+    width: 100%;
+}
+}html {
+    scroll-behavior: smooth;
+}h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    text-align: center;
+}.contact-button {
+    display: inline-block;
+    background-color: #333;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.contact-button:hover {
+    background-color: purple;
+    transform: scale(1.05);
+}
